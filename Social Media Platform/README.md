@@ -116,13 +116,13 @@ Social Media Platform
 ### Clone Repository
 
 ```bash
-git clone https://github.com/RajarapuRamya/CodeAlpha_ProjectName.git
+git clone https://github.com/RajarapuRamya/CodeAlpha_ConnectHub.git
 ```
 
 ### Move Into Project
 
 ```bash
-cd CodeAlpha_ProjectName
+cd CodeAlpha_ConnectHub
 ```
 
 ### Install Backend Dependencies
@@ -170,7 +170,7 @@ This project helped strengthen skills in:
 ### Rajarapu Ramya
 
 GitHub:
-https://github.com/RajarapuRamya/CodeAlpha_ProjectName.git
+https://github.com/RajarapuRamya/CodeAlpha_ConnectHub.git
 ---
 
 # ⭐ Support
